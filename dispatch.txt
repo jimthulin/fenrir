@@ -1,6 +1,6 @@
-FENRIR WEEKLY DISPATCH · week ending 2026-12-04
-OMXS30 3,359.21 (+1.9%) · S&P 500 7,297.07 (-0.0%)
-Position held: ×2 → Fenrir week: +3.7%
+FENRIR WEEKLY DISPATCH · week ending 2026-12-11
+OMXS30 3,287.94 (-2.1%) · S&P 500 7,066.17 (-3.2%)
+Position held: ×2 → Fenrir week: -4.2%
 No regime change. Hold: BULL ×2 — XACT Bull 2 (SE0003051010).
-Ladder: +6.9% vs MA52w · OMX machine BULL-TR (RSI 58.7, MACD% 0.68) · S&P machine CASH (RSI 47.6, MACD% -0.34)
-Data: appended 2026-12-04: OMX 3359.21 SPX 7297.07 WLD 4704.1
+Ladder: +4.4% vs MA52w · OMX machine BULL-TR (RSI 54.2, MACD% 0.64) · S&P machine BEAR (RSI 42.4, MACD% -0.62)
+Data: appended 2026-12-11: OMX 3287.94 SPX 7066.17 WLD 4554.2
